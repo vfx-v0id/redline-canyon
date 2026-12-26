@@ -7,6 +7,7 @@ import { CanyonGameEngine } from './game/engine';
 import { MultiplayerManager, type MultiplayerInfo, type PlayerSyncData } from './game/multiplayer';
 import { PLAYER_LIVERIES, type GameMode, type GameSettings, type HudSnapshot, type RunSummary } from './game/types';
 import { groundHeightAt } from './game/world';
+import { MobileControls } from './MobileControls';
 
 const DEFAULT_SETTINGS: GameSettings = {
   cameraMode: 'chase',
