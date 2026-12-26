@@ -10,6 +10,7 @@ jobs:
         with:
           node-version: 20
       - run: npm install --legacy-peer-deps
+      - run: npm install peerjs --legacy-peer-deps
       - run: npm install --save-dev electron electron-builder --legacy-peer-deps
       - run: npm run build
       - run: node -e "const fs=require('fs');const p=JSON.parse(fs.readFileSync('package.json'));p.main='electron-main.js';fs.writeFileSync('package.json',JSON.stringify(p,null,2));"
@@ -31,7 +32,7 @@ jobs:
           distribution: 'temurin'
           java-version: '21'
       - run: npm install --legacy-peer-deps
-      - run: npm install @capacitor/core @capacitor/cli @capacitor/android --legacy-peer-deps
+      - run: npm install peerjs @capacitor/core @capacitor/cli @capacitor/android --legacy-peer-deps
       - run: npm run build
       - run: npx cap init "Redline Canyon" com.redlinecanyon.game --web-dir dist
       - run: npx cap add android
