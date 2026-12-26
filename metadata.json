@@ -1,0 +1,6 @@
+{
+  "name": "Redline Canyon",
+  "description": "An endless 3D dune buggy racing game set in a golden-hour sandy canyon with jumps, nitro boosts, rivals, and a pause menu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
