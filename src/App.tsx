@@ -355,7 +355,7 @@ export default function App() {
         />
       )}
 
-      {!hud.webglError && (hud.phase === 'playing' || hud.phase === 'paused') && (
+            {!hud.webglError && (hud.phase === 'playing' || hud.phase === 'paused') && (
         <HudOverlay
           hud={hud}
           multiplayerInfo={multiplayerInfo}
@@ -365,6 +365,8 @@ export default function App() {
           onTouchControl={handleTouchControl}
         />
       )}
+
+      {!hud.webglError && hud.phase === 'playing' && <MobileControls />}
 
       {!hud.webglError && hud.phase === 'paused' && (
         <PauseModal
